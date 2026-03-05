@@ -1,0 +1,153 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.game-wrapper {
+    display: flex;
+    gap: 40px;
+    background: #1e1e24;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    min-width: 250px;
+    max-width: 300px;
+}
+
+.title {
+    margin-top: 0;
+    color: #4db8ff;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 10px rgba(77, 184, 255, 0.3);
+}
+
+.status-box {
+    background: #2a2a35;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border-left: 5px solid #4db8ff;
+}
+
+.status-box p {
+    margin: 0 0 5px 0;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.status-box h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+label {
+    font-size: 0.95rem;
+    color: #bbb;
+}
+
+select {
+    padding: 12px;
+    background: #2a2a35;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #4db8ff;
+}
+
+button {
+    padding: 12px;
+    background: #4db8ff;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 0 #0077cc;
+}
+
+button:hover {
+    background: #73c8ff;
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #0077cc;
+}
+
+button:active {
+    transform: translateY(4px);
+    box-shadow: 0 0 0 #0077cc;
+}
+
+#undoBtn {
+    background: #444;
+    color: #fff;
+    box-shadow: 0 4px 0 #222;
+}
+
+#undoBtn:hover {
+    background: #555;
+    box-shadow: 0 2px 0 #222;
+}
+
+.engine-info {
+    font-size: 0.85rem;
+    color: #888;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.engine-info p {
+    margin: 5px 0;
+}
+
+.engine-info span {
+    color: #e0e0e0;
+    font-family: monospace;
+}
+
+.board-container {
+    padding: 10px;
+    background: #2a2a35;
+    border-radius: 12px;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Modificar estilos del tablero para que combine mejor */
+.white-1e1d7 {
+    background-color: #f0d9b5;
+}
+
+.black-3c85d {
+    background-color: #b58863;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajedrez contra la IA</title>
+    <!-- jQuery (Requerido por chessboard.js) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Chessboard.js CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css">
+    <!-- Chessboard.js JS -->
+    <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+    <!-- Chess.js (Lógica del juego y validación de movimientos) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-wrapper">
+        <div class="sidebar">
+            <h1 class="title">Ajedrez IA</h1>
+            <div class="status-box">
+                <p>Estado del juego:</p>
+                <h2 id="status">Tu turno (Blancas)</h2>
+            </div>
+
+            <div class="controls">
+                <label for="difficulty">Dificultad de la IA:</label>
+                <select id="difficulty">
+                    <option value="1">Fácil (Novato)</option>
+                    <option value="2" selected>Media (Aficionado)</option>
+                    <option value="3">Difícil (Avanzado)</option>
+                </select>
+
+                <button id="startBtn">Nueva Partida</button>
+                <button id="undoBtn">Deshacer Movimiento</button>
+            </div>
+
+            <div class="engine-info">
+                <p>Nodos evaluados: <span id="nodes-evaluated">0</span></p>
+                <p>Tiempo de IA: <span id="time-taken">0</span> s</p>
+            </div>
+        </div>
+
+        <div class="board-container">
+            <div id="myBoard" style="width: 500px"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
